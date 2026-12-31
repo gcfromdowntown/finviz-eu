@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T22:40:39.469Z",
+  "timestamp": "2026-12-31T22:29:20.960Z",
   "stockCount": 19,
   "sectorPerformance": [
     {
@@ -382,7 +382,7 @@
       "ew1W": 1.8533333333333333,
       "sizeSpread": 0.7713731005747093,
       "sizeLeadership": "LARGE_CAP_LED",
-      "sharesPctChange": -0.015318075328888207,
+      "sharesPctChange": -0.005406379527842922,
       "priceChange": 2.6247064339080426,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 3,
@@ -421,7 +421,7 @@
       "ew1W": 3.24,
       "sizeSpread": 0.03456701801380202,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.02216708023159651,
+      "sharesPctChange": -0.010090984284532768,
       "priceChange": 3.2745670180138022,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 2,
@@ -460,7 +460,7 @@
       "ew1W": 1.47,
       "sizeSpread": -0.266807277656121,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.012874908558887949,
+      "sharesPctChange": -0.008485735186539754,
       "priceChange": 1.203192722343879,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 10,
@@ -498,7 +498,7 @@
       "ew1W": 2.245,
       "sizeSpread": 0.03479956779744775,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.01808654496281265,
+      "sharesPctChange": -0.0045638945233265026,
       "priceChange": 2.279799567797448,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 6,
@@ -535,7 +535,7 @@
       "ew1W": 1.365,
       "sizeSpread": -0.04256844540156357,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.01701816663186466,
+      "sharesPctChange": -0.005220296512841922,
       "priceChange": 1.3224315545984364,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 9,
@@ -573,7 +573,7 @@
       "ew1W": 2.48,
       "sizeSpread": 0,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.015562403697996982,
+      "sharesPctChange": -0.00493066255778134,
       "priceChange": 2.48,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 5,
@@ -611,7 +611,7 @@
       "ew1W": 2.045,
       "sizeSpread": 0.22985990671311773,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.014789337919174536,
+      "sharesPctChange": -0.002579535683576879,
       "priceChange": 2.2748599067131177,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 7,
@@ -649,7 +649,7 @@
       "ew1W": 4.03,
       "sizeSpread": 0,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.024322446143155062,
+      "sharesPctChange": -0.02067407922168181,
       "priceChange": 4.03,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 1,
@@ -687,7 +687,7 @@
       "ew1W": 2.51,
       "sizeSpread": 0,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.016765285996055333,
+      "sharesPctChange": -0.006903353057199222,
       "priceChange": 2.51,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 4,
@@ -724,7 +724,7 @@
       "ew1W": 1.13,
       "sizeSpread": 0,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.026532769556025244,
+      "sharesPctChange": -0.019344608879492534,
       "priceChange": 1.13,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 11,
@@ -763,7 +763,7 @@
       "ew1W": 1.85,
       "sizeSpread": 0,
       "sizeLeadership": "BROAD_BASED",
-      "sharesPctChange": -0.009844134536505365,
+      "sharesPctChange": -0.0021328958162428486,
       "priceChange": 1.85,
       "flowPriceSignal": "NEUTRAL",
       "rank1W": 8,
@@ -991,34 +991,6 @@
       "trendPhase": "NEUTRAL"
     },
     {
-      "assetClass": "美國債券",
-      "label": "20年期以上美債",
-      "tickers": [
-        "TLT"
-      ],
-      "avgPerf1W": -0.89,
-      "avgPerf1M": -2.58,
-      "avgPerf3M": -0.19,
-      "avgRelVolume": 0.56,
-      "flowScore": -2.85,
-      "signal": "NEUTRAL",
-      "trendPhase": "ESTABLISHED_DOWNTREND"
-    },
-    {
-      "assetClass": "美國股市",
-      "label": "標普500",
-      "tickers": [
-        "SPY"
-      ],
-      "avgPerf1W": 0.12,
-      "avgPerf1M": 0.18,
-      "avgPerf3M": -5.41,
-      "avgRelVolume": 0.72,
-      "flowScore": -3.18,
-      "signal": "OUTFLOW",
-      "trendPhase": "NEUTRAL"
-    },
-    {
       "assetClass": "黃金",
       "label": "Xetra 實金",
       "tickers": [
@@ -1033,17 +1005,45 @@
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
+      "assetClass": "美國股市",
+      "label": "標普500",
+      "tickers": [
+        "SPY"
+      ],
+      "avgPerf1W": -1.5,
+      "avgPerf1M": -1.3,
+      "avgPerf3M": -5.51,
+      "avgRelVolume": 0.83,
+      "flowScore": -7.56,
+      "signal": "OUTFLOW",
+      "trendPhase": "NEUTRAL"
+    },
+    {
+      "assetClass": "美國債券",
+      "label": "20年期以上美債",
+      "tickers": [
+        "TLT"
+      ],
+      "avgPerf1W": -2.63,
+      "avgPerf1M": -4.56,
+      "avgPerf3M": -1.06,
+      "avgRelVolume": 0.72,
+      "flowScore": -8.06,
+      "signal": "OUTFLOW",
+      "trendPhase": "ESTABLISHED_DOWNTREND"
+    },
+    {
       "assetClass": "商品",
       "label": "商品指數, 石油",
       "tickers": [
         "DBC",
         "USO"
       ],
-      "avgPerf1W": -6.29,
-      "avgPerf1M": -6.15,
-      "avgPerf3M": -13.91,
-      "avgRelVolume": 0.66,
-      "flowScore": -18.69,
+      "avgPerf1W": -0.88,
+      "avgPerf1M": -2.45,
+      "avgPerf3M": -11.2,
+      "avgRelVolume": 0.71,
+      "flowScore": -10.46,
       "signal": "OUTFLOW",
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
@@ -1053,11 +1053,11 @@
       "tickers": [
         "IBIT"
       ],
-      "avgPerf1W": 2.67,
-      "avgPerf1M": -19.37,
-      "avgPerf3M": -42.61,
-      "avgRelVolume": 0.82,
-      "flowScore": -51.96,
+      "avgPerf1W": 4.46,
+      "avgPerf1M": -15.37,
+      "avgPerf3M": -40.99,
+      "avgRelVolume": 0.84,
+      "flowScore": -46.11,
       "signal": "OUTFLOW",
       "trendPhase": "ESTABLISHED_DOWNTREND"
     }
@@ -1068,12 +1068,12 @@
       "sector": "Consumer Cyclical",
       "totalAssets": 171456480,
       "sharesOutstanding": 4348927.837666456,
-      "sharesPct5Day": -0.015852885225110965,
-      "sharesPct1Month": -0.10958815442252486,
+      "sharesPct5Day": -0.0027901077996194713,
+      "sharesPct1Month": -0.08047156625642295,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -2761863.40206185,
-      "flow1Month": -21102144.24966076,
+      "flow5Day": -479720.5341472626,
+      "flow1Month": -15004833.98239389,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1083,12 +1083,12 @@
       "sector": "Financial",
       "totalAssets": 2884724992,
       "sharesOutstanding": 75496597.53991102,
-      "sharesPct5Day": -0.024470034022507255,
-      "sharesPct1Month": -0.007416750404368136,
+      "sharesPct5Day": -0.014001570269563087,
+      "sharesPct1Month": 0.017656741897333943,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -72359969.61824322,
-      "flow1Month": -21555154.45140028,
+      "flow5Day": -40964243.41658926,
+      "flow1Month": 50051105.182646275,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1098,12 +1098,12 @@
       "sector": "Basic Materials",
       "totalAssets": 443285408,
       "sharesOutstanding": 6231169.637334833,
-      "sharesPct5Day": -0.0196795052010122,
-      "sharesPct1Month": -0.1361489527833131,
+      "sharesPct5Day": -0.005903851560303572,
+      "sharesPct1Month": -0.10559005662603058,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -8898760.6997419,
-      "flow1Month": -69864873.43828487,
+      "flow5Day": -2632633.9276018143,
+      "flow1Month": -52332302.07129121,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1113,12 +1113,12 @@
       "sector": "Basic Materials",
       "totalAssets": 113289392,
       "sharesOutstanding": 828744.6378931969,
-      "sharesPct5Day": -0.012874908558887949,
-      "sharesPct1Month": 0.0580761369156136,
+      "sharesPct5Day": -0.008485735186539754,
+      "sharesPct1Month": 0.07445453218196567,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -1477614.7170594186,
-      "flow1Month": 6218276.749023169,
+      "flow5Day": -969571.3052973151,
+      "flow1Month": 7850410.073109359,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1128,12 +1128,12 @@
       "sector": "Industrials",
       "totalAssets": 773439936,
       "sharesOutstanding": 8688383.913727252,
-      "sharesPct5Day": -0.01797348910357225,
-      "sharesPct1Month": -0.044300669563617695,
+      "sharesPct5Day": -0.0037070321276118363,
+      "sharesPct1Month": -0.026281277105454342,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -14155844.172958136,
-      "flow1Month": -35852182.73240435,
+      "flow5Day": -2877834.9180289507,
+      "flow1Month": -20875627.43172419,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1143,12 +1143,12 @@
       "sector": "Financial",
       "totalAssets": 96904152,
       "sharesOutstanding": 986703.5128805621,
-      "sharesPct5Day": -0.01965176662254347,
-      "sharesPct1Month": -0.040124948613437635,
+      "sharesPct5Day": -0.01028408512371444,
+      "sharesPct1Month": -0.015591728927693968,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -1942511.5637723356,
-      "flow1Month": -4050812.7738209814,
+      "flow5Day": -1006925.8592592478,
+      "flow1Month": -1534833.9854014516,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1158,12 +1158,12 @@
       "sector": "Consumer Defensive",
       "totalAssets": 347502848,
       "sharesOutstanding": 4934718.091451292,
-      "sharesPct5Day": -0.003976143141153195,
-      "sharesPct1Month": -0.0070464337517195195,
+      "sharesPct5Day": 0.0032661175802328525,
+      "sharesPct1Month": -0.005647907602074245,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -1387236.9181637168,
-      "flow1Month": -2466032.531831026,
+      "flow5Day": 1131290.2341118455,
+      "flow1Month": -1973811.884106934,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1173,12 +1173,12 @@
       "sector": "Healthcare",
       "totalAssets": 725556672,
       "sharesOutstanding": 5589804.869029275,
-      "sharesPct5Day": -0.015562403697996982,
-      "sharesPct1Month": -0.03172479583657656,
+      "sharesPct5Day": -0.00493066255778134,
+      "sharesPct1Month": -0.023289006793492682,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -11469905.129441261,
-      "flow1Month": -23772308.93457949,
+      "flow5Day": -3595201.8432952166,
+      "flow1Month": -17300403.47738695,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1188,12 +1188,12 @@
       "sector": "Industrials",
       "totalAssets": 539189056,
       "sharesOutstanding": 4557040.703177823,
-      "sharesPct5Day": -0.01808654496281265,
-      "sharesPct1Month": -0.09852352365788418,
+      "sharesPct5Day": -0.0045638945233265026,
+      "sharesPct1Month": -0.07778636140052841,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -9931697.19263208,
-      "flow1Month": -58928665.48270059,
+      "flow5Day": -2472084.3117676973,
+      "flow1Month": -45479217.632175446,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1203,12 +1203,12 @@
       "sector": "Financial",
       "totalAssets": 565131712,
       "sharesOutstanding": 9348746.269644333,
-      "sharesPct5Day": -0.02216708023159651,
-      "sharesPct1Month": -0.16841831920281294,
+      "sharesPct5Day": -0.010090984284532768,
+      "sharesPct1Month": -0.15771755017439854,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -12811309.322957158,
-      "flow1Month": -114454821.77049184,
+      "flow5Day": -5760868.053475976,
+      "flow1Month": -105821021.3936652,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1218,12 +1218,12 @@
       "sector": "Communication Services",
       "totalAssets": 13487866,
       "sharesOutstanding": 370088.2425572781,
-      "sharesPct5Day": -0.012072986692275961,
-      "sharesPct1Month": -0.22224014417894283,
+      "sharesPct5Day": -0.003155439703663075,
+      "sharesPct1Month": -0.21016242007741467,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -164828.80266629718,
-      "flow1Month": -3854075.6019630805,
+      "flow5Day": -42694.8689788077,
+      "flow1Month": -3588892.9981246404,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1233,12 +1233,12 @@
       "sector": "Energy",
       "totalAssets": 566300480,
       "sharesOutstanding": 9838437.804030577,
-      "sharesPct5Day": -0.024322446143155062,
-      "sharesPct1Month": -0.2478931689413123,
+      "sharesPct5Day": -0.02067407922168181,
+      "sharesPct1Month": -0.23312911260453986,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -14117177.207977295,
-      "flow1Month": -186651702.60796642,
+      "flow5Day": -11954897.48447764,
+      "flow1Month": -172155613.85869157,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1248,12 +1248,12 @@
       "sector": "Consumer Defensive",
       "totalAssets": 197755696,
       "sharesOutstanding": 2064686.7404468574,
-      "sharesPct5Day": -0.01701816663186466,
-      "sharesPct1Month": 0.04531347460063422,
+      "sharesPct5Day": -0.005220296512841922,
+      "sharesPct1Month": 0.06248718043269201,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -3423704.5616568923,
-      "flow1Month": 8572545.868358135,
+      "flow5Day": -1037760.7892527282,
+      "flow1Month": 11630442.310383648,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1263,12 +1263,12 @@
       "sector": "Real Estate",
       "totalAssets": 59840648,
       "sharesOutstanding": 4215317.554240631,
-      "sharesPct5Day": -0.016765285996055333,
-      "sharesPct1Month": -0.011792509467253668,
+      "sharesPct5Day": -0.006903353057199222,
+      "sharesPct1Month": 0.002037736790938873,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -1020352.0722166523,
-      "flow1Month": -714092.3488509133,
+      "flow5Day": -415972.72691161186,
+      "flow1Month": 121691.51474647969,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1278,12 +1278,12 @@
       "sector": "Consumer Cyclical",
       "totalAssets": 14492515,
       "sharesOutstanding": 296704.16624014743,
-      "sharesPct5Day": -0.009929368410277263,
-      "sharesPct1Month": 0.2932321012051604,
+      "sharesPct5Day": -0.00552768963046364,
+      "sharesPct1Month": 0.32001148454123846,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -145344.70171629265,
-      "flow1Month": 3286085.0123013835,
+      "flow5Day": -80555.41019042581,
+      "flow1Month": 3513432.492216531,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1293,12 +1293,12 @@
       "sector": "Technology",
       "totalAssets": 229891088,
       "sharesOutstanding": 2430138.3509513745,
-      "sharesPct5Day": -0.026532769556025244,
-      "sharesPct1Month": -0.1766148500774396,
+      "sharesPct5Day": -0.019344608879492534,
+      "sharesPct1Month": -0.152039077095027,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -6265898.912802666,
-      "flow1Month": -49311285.30199766,
+      "flow5Day": -4534878.63576588,
+      "flow1Month": -41219386.303970814,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1308,12 +1308,12 @@
       "sector": "Communication Services",
       "totalAssets": 260131312,
       "sharesOutstanding": 8946906.689595873,
-      "sharesPct5Day": -0.014789337919174536,
-      "sharesPct1Month": -0.10049101644355733,
+      "sharesPct5Day": -0.002579535683576879,
+      "sharesPct1Month": -0.08602497388684663,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -3904921.0738348663,
-      "flow1Month": -29061255.006394148,
+      "flow5Day": -672753.3931034207,
+      "flow1Month": -24484027.1151793,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1323,12 +1323,12 @@
       "sector": "Consumer Cyclical",
       "totalAssets": 63732208,
       "sharesOutstanding": 2297070.0306361504,
-      "sharesPct5Day": -0.015318075328888207,
-      "sharesPct1Month": -0.04808114681839074,
+      "sharesPct5Day": -0.005406379527842922,
+      "sharesPct1Month": -0.03319890735968881,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -991441.7423133254,
-      "flow1Month": -3219095.450905621,
+      "flow5Day": -346433.4553361237,
+      "flow1Month": -2188495.3226957023,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1338,12 +1338,12 @@
       "sector": "Utilities",
       "totalAssets": 890204032,
       "sharesOutstanding": 14605480.426579162,
-      "sharesPct5Day": -0.009844134536505365,
-      "sharesPct1Month": -0.01931979841352196,
+      "sharesPct5Day": -0.0021328958162428486,
+      "sharesPct1Month": -0.006149506450067146,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
-      "flow5Day": -8850412.911350608,
-      "flow1Month": -17537381.11294782,
+      "flow5Day": -1902770.8674778938,
+      "flow1Month": -5508188.074753642,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1355,133 +1355,133 @@
       "sector": "Consumer Cyclical",
       "totalAssets": 171456480,
       "price": 39.425,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXV1.DE",
       "sector": "Financial",
       "totalAssets": 2884724992,
       "price": 38.21,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXV6.DE",
       "sector": "Basic Materials",
       "totalAssets": 443285408,
       "price": 71.14,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXV7.DE",
       "sector": "Basic Materials",
       "totalAssets": 113289392,
       "price": 136.7,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXV8.DE",
       "sector": "Industrials",
       "totalAssets": 773439936,
       "price": 89.02,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXH2.DE",
       "sector": "Financial",
       "totalAssets": 96904152,
       "price": 98.21,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXH3.DE",
       "sector": "Consumer Defensive",
       "totalAssets": 347502848,
       "price": 70.42,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXV4.DE",
       "sector": "Healthcare",
       "totalAssets": 725556672,
       "price": 129.8,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXH4.DE",
       "sector": "Industrials",
       "totalAssets": 539189056,
       "price": 118.32,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXH5.DE",
       "sector": "Financial",
       "totalAssets": 565131712,
       "price": 60.45,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXH6.DE",
       "sector": "Communication Services",
       "totalAssets": 13487866,
       "price": 36.445,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXH1.DE",
       "sector": "Energy",
       "totalAssets": 566300480,
       "price": 57.56,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXH7.DE",
       "sector": "Consumer Defensive",
       "totalAssets": 197755696,
       "price": 95.78,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXI5.DE",
       "sector": "Real Estate",
       "totalAssets": 59840648,
       "price": 14.196,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXH8.DE",
       "sector": "Consumer Cyclical",
       "totalAssets": 14492515,
       "price": 48.845,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXV3.DE",
       "sector": "Technology",
       "totalAssets": 229891088,
       "price": 94.6,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXV2.DE",
       "sector": "Communication Services",
       "totalAssets": 260131312,
       "price": 29.075,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXV9.DE",
       "sector": "Consumer Cyclical",
       "totalAssets": 63732208,
       "price": 27.745,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "EXH9.DE",
       "sector": "Utilities",
       "totalAssets": 890204032,
       "price": 60.95,
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     }
   ],
   "nportData": [],
@@ -1684,19 +1684,19 @@
     {
       "ticker": "SPY",
       "label": "標普500",
-      "sma20": 0.96,
-      "sma50": -0.96,
-      "sma200": -1.15,
-      "rsi": 52.26,
+      "sma20": 0.21,
+      "sma50": -1.68,
+      "sma200": -2.02,
+      "rsi": 60.76,
       "trendPhase": "NEUTRAL"
     },
     {
       "ticker": "TLT",
       "label": "20年期以上美債",
-      "sma20": -1.68,
-      "sma50": -2.06,
-      "sma200": -4.69,
-      "rsi": 28.7,
+      "sma20": -3.28,
+      "sma50": -3.72,
+      "sma200": -6.3,
+      "rsi": 14.93,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
@@ -1711,28 +1711,28 @@
     {
       "ticker": "USO",
       "label": "石油",
-      "sma20": -3.98,
-      "sma50": -9.46,
-      "sma200": -3.65,
-      "rsi": 41.07,
-      "trendPhase": "ESTABLISHED_DOWNTREND"
+      "sma20": 0.74,
+      "sma50": -5.01,
+      "sma200": 0.68,
+      "rsi": 49.91,
+      "trendPhase": "EARLY_DOWNTREND"
     },
     {
       "ticker": "DBC",
       "label": "商品指數",
-      "sma20": -4.77,
-      "sma50": -9.48,
-      "sma200": -8.85,
-      "rsi": 23.44,
+      "sma20": -2.08,
+      "sma50": -6.92,
+      "sma200": -6.59,
+      "rsi": 37.39,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     },
     {
       "ticker": "IBIT",
       "label": "比特幣ETF",
-      "sma20": 0.49,
-      "sma50": -22.44,
-      "sma200": -30.96,
-      "rsi": 44.5,
+      "sma20": 3.67,
+      "sma50": -20,
+      "sma200": -29.42,
+      "rsi": 56.37,
       "trendPhase": "ESTABLISHED_DOWNTREND"
     }
   ],
@@ -2012,8 +2012,8 @@
           "rationale": "方向未明兼資金流出 — 保持觀望，等訊號",
           "factors": [
             "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：OUTFLOW（評分 -3.2）"
+            "RSI 61（偏高）",
+            "資金流：OUTFLOW（評分 -7.6）"
           ]
         },
         {
@@ -2036,8 +2036,8 @@
           "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -2.9）",
+            "RSI 15（超賣）",
+            "資金流：OUTFLOW（評分 -8.1）",
             "均線空頭排列（價格低於所有均線）",
             "超賣但趨勢向下 — 反彈料短暫"
           ]
@@ -2057,19 +2057,6 @@
           ]
         },
         {
-          "ticker": "USO",
-          "label": "石油",
-          "action": "SELL",
-          "confidence": 80,
-          "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "資金流：OUTFLOW（評分 -18.7）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
           "ticker": "DBC",
           "label": "商品指數",
           "action": "SELL",
@@ -2077,10 +2064,9 @@
           "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 23（超賣）",
-            "資金流：OUTFLOW（評分 -18.7）",
-            "均線空頭排列（價格低於所有均線）",
-            "超賣但趨勢向下 — 反彈料短暫"
+            "RSI 37（偏弱）",
+            "資金流：OUTFLOW（評分 -10.5）",
+            "均線空頭排列（價格低於所有均線）"
           ]
         },
         {
@@ -2091,8 +2077,20 @@
           "rationale": "低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 45（中性）",
-            "資金流：OUTFLOW（評分 -52.0）"
+            "RSI 56（中性）",
+            "資金流：OUTFLOW（評分 -46.1）"
+          ]
+        },
+        {
+          "ticker": "USO",
+          "label": "石油",
+          "action": "SELL",
+          "confidence": 75,
+          "rationale": "跌穿 SMA50 兼資金流出 — 趨勢轉壞",
+          "factors": [
+            "趨勢：早期跌勢",
+            "RSI 50（中性）",
+            "資金流：OUTFLOW（評分 -10.5）"
           ]
         }
       ]
@@ -2343,6 +2341,21 @@
       ],
       "assetClass": [
         {
+          "ticker": "TLT",
+          "label": "20年期以上美債",
+          "action": "BUY",
+          "confidence": 80,
+          "rationale": "投降式拋售訊號 — RSI 15 超賣，低於 SMA200 -6.3%",
+          "factors": [
+            "趨勢：跌勢確立",
+            "RSI 15（超賣）",
+            "資金流：OUTFLOW（評分 -8.1）",
+            "均線空頭排列（價格低於所有均線）",
+            "遠低於長期平均 ＝ 均值回歸機會",
+            "資金流出 ＝ 恐慌拋售 — 逆勢買入區"
+          ]
+        },
+        {
           "ticker": "4GLD.DE",
           "label": "Xetra 實金",
           "action": "BUY",
@@ -2361,29 +2374,14 @@
           "ticker": "DBC",
           "label": "商品指數",
           "action": "BUY",
-          "confidence": 80,
-          "rationale": "投降式拋售訊號 — RSI 23 超賣，低於 SMA200 -8.8%",
+          "confidence": 65,
+          "rationale": "低於所有均線兼 RSI 偏弱 — 吸納區",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 23（超賣）",
-            "資金流：OUTFLOW（評分 -18.7）",
+            "RSI 37（偏弱）",
+            "資金流：OUTFLOW（評分 -10.5）",
             "均線空頭排列（價格低於所有均線）",
-            "遠低於長期平均 ＝ 均值回歸機會",
-            "資金流出 ＝ 恐慌拋售 — 逆勢買入區"
-          ]
-        },
-        {
-          "ticker": "TLT",
-          "label": "20年期以上美債",
-          "action": "BUY",
-          "confidence": 75,
-          "rationale": "投降式拋售訊號 — RSI 29 超賣，低於 SMA200 -4.7%",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -2.9）",
-            "均線空頭排列（價格低於所有均線）",
-            "遠低於長期平均 ＝ 均值回歸機會"
+            "價格已洗倉 — 精明資金常喺呢度吸納"
           ]
         },
         {
@@ -2412,19 +2410,6 @@
           ]
         },
         {
-          "ticker": "USO",
-          "label": "石油",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "跌勢未夠超賣 — 等投降式拋售",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "資金流：OUTFLOW（評分 -18.7）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
           "ticker": "IBIT",
           "label": "比特幣ETF",
           "action": "HOLD",
@@ -2432,8 +2417,20 @@
           "rationale": "跌勢未夠超賣 — 等投降式拋售",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 45（中性）",
-            "資金流：OUTFLOW（評分 -52.0）"
+            "RSI 56（中性）",
+            "資金流：OUTFLOW（評分 -46.1）"
+          ]
+        },
+        {
+          "ticker": "USO",
+          "label": "石油",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "破位向下但未超賣 — 逆勢入場言之尚早",
+          "factors": [
+            "趨勢：早期跌勢",
+            "RSI 50（中性）",
+            "資金流：OUTFLOW（評分 -10.5）"
           ]
         },
         {
@@ -2444,8 +2441,8 @@
           "rationale": "無極端情況 — 逆勢操作無優勢",
           "factors": [
             "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：OUTFLOW（評分 -3.2）"
+            "RSI 61（偏高）",
+            "資金流：OUTFLOW（評分 -7.6）"
           ]
         }
       ]
@@ -2717,18 +2714,6 @@
           ]
         },
         {
-          "ticker": "SPY",
-          "label": "標普500",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "排名輕微轉差（變動：0）— 留意會否加速",
-          "factors": [
-            "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：OUTFLOW（評分 -3.2）"
-          ]
-        },
-        {
           "ticker": "4GLD.DE",
           "label": "Xetra 實金",
           "action": "HOLD",
@@ -2754,16 +2739,29 @@
           ]
         },
         {
+          "ticker": "TLT",
+          "label": "20年期以上美債",
+          "action": "SELL",
+          "confidence": 80,
+          "rationale": "資金快速輪動出（排名變動：0），趨勢破壞 — 離場",
+          "factors": [
+            "趨勢：跌勢確立",
+            "RSI 15（超賣）",
+            "資金流：OUTFLOW（評分 -8.1）",
+            "均線空頭排列（價格低於所有均線）",
+            "排名變動：0（由領頭位置跌落）"
+          ]
+        },
+        {
           "ticker": "USO",
           "label": "石油",
           "action": "SELL",
           "confidence": 80,
           "rationale": "資金快速輪動出（排名變動：0），趨勢破壞 — 離場",
           "factors": [
-            "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "資金流：OUTFLOW（評分 -18.7）",
-            "均線空頭排列（價格低於所有均線）",
+            "趨勢：早期跌勢",
+            "RSI 50（中性）",
+            "資金流：OUTFLOW（評分 -10.5）",
             "排名變動：0（由領頭位置跌落）"
           ]
         },
@@ -2775,8 +2773,8 @@
           "rationale": "資金快速輪動出（排名變動：0），趨勢破壞 — 離場",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 23（超賣）",
-            "資金流：OUTFLOW（評分 -18.7）",
+            "RSI 37（偏弱）",
+            "資金流：OUTFLOW（評分 -10.5）",
             "均線空頭排列（價格低於所有均線）",
             "排名變動：0（由領頭位置跌落）"
           ]
@@ -2789,22 +2787,22 @@
           "rationale": "資金快速輪動出（排名變動：0），趨勢破壞 — 離場",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 45（中性）",
-            "資金流：OUTFLOW（評分 -52.0）",
+            "RSI 56（中性）",
+            "資金流：OUTFLOW（評分 -46.1）",
             "排名變動：0（由領頭位置跌落）"
           ]
         },
         {
-          "ticker": "TLT",
-          "label": "20年期以上美債",
+          "ticker": "SPY",
+          "label": "標普500",
           "action": "SELL",
-          "confidence": 55,
-          "rationale": "排名穩定但包尾 — 無催化劑輪動入",
+          "confidence": 65,
+          "rationale": "由領頭位置跌落（排名變動：0）— 資金輪動去其他板塊",
           "factors": [
-            "趨勢：跌勢確立",
-            "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -2.9）",
-            "均線空頭排列（價格低於所有均線）"
+            "趨勢：中性",
+            "RSI 61（偏高）",
+            "資金流：OUTFLOW（評分 -7.6）",
+            "排名變動：0（由領頭位置跌落）"
           ]
         }
       ]
@@ -3087,8 +3085,8 @@
           "rationale": "維持比重 — 方向未明兼資金流出 — 保持觀望，等訊號",
           "factors": [
             "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：OUTFLOW（評分 -3.2）"
+            "RSI 61（偏高）",
+            "資金流：OUTFLOW（評分 -7.6）"
           ]
         },
         {
@@ -3111,8 +3109,8 @@
           "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -2.9）",
+            "RSI 15（超賣）",
+            "資金流：OUTFLOW（評分 -8.1）",
             "均線空頭排列（價格低於所有均線）",
             "超賣但趨勢向下 — 反彈料短暫",
             "輪動模式：將比重由呢隻轉去領先者"
@@ -3134,20 +3132,6 @@
           ]
         },
         {
-          "ticker": "USO",
-          "label": "石油",
-          "action": "SELL",
-          "confidence": 75,
-          "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "資金流：OUTFLOW（評分 -18.7）",
-            "均線空頭排列（價格低於所有均線）",
-            "輪動模式：將比重由呢隻轉去領先者"
-          ]
-        },
-        {
           "ticker": "DBC",
           "label": "商品指數",
           "action": "SELL",
@@ -3155,10 +3139,9 @@
           "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 23（超賣）",
-            "資金流：OUTFLOW（評分 -18.7）",
+            "RSI 37（偏弱）",
+            "資金流：OUTFLOW（評分 -10.5）",
             "均線空頭排列（價格低於所有均線）",
-            "超賣但趨勢向下 — 反彈料短暫",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
         },
@@ -3170,8 +3153,21 @@
           "rationale": "減持 — 低於 SMA50 及 SMA200 — 跌勢確立，避開",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 45（中性）",
-            "資金流：OUTFLOW（評分 -52.0）",
+            "RSI 56（中性）",
+            "資金流：OUTFLOW（評分 -46.1）",
+            "輪動模式：將比重由呢隻轉去領先者"
+          ]
+        },
+        {
+          "ticker": "USO",
+          "label": "石油",
+          "action": "SELL",
+          "confidence": 70,
+          "rationale": "減持 — 跌穿 SMA50 兼資金流出 — 趨勢轉壞",
+          "factors": [
+            "趨勢：早期跌勢",
+            "RSI 50（中性）",
+            "資金流：OUTFLOW（評分 -10.5）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
         }
@@ -3426,6 +3422,22 @@
       ],
       "assetClass": [
         {
+          "ticker": "TLT",
+          "label": "20年期以上美債",
+          "action": "BUY",
+          "confidence": 75,
+          "rationale": "增持 — 投降式拋售訊號 — RSI 15 超賣，低於 SMA200 -6.3%",
+          "factors": [
+            "趨勢：跌勢確立",
+            "RSI 15（超賣）",
+            "資金流：OUTFLOW（評分 -8.1）",
+            "均線空頭排列（價格低於所有均線）",
+            "遠低於長期平均 ＝ 均值回歸機會",
+            "資金流出 ＝ 恐慌拋售 — 逆勢買入區",
+            "輪動模式：將比重由落後者轉入呢隻"
+          ]
+        },
+        {
           "ticker": "4GLD.DE",
           "label": "Xetra 實金",
           "action": "BUY",
@@ -3445,30 +3457,14 @@
           "ticker": "DBC",
           "label": "商品指數",
           "action": "BUY",
-          "confidence": 75,
-          "rationale": "增持 — 投降式拋售訊號 — RSI 23 超賣，低於 SMA200 -8.8%",
+          "confidence": 60,
+          "rationale": "增持 — 低於所有均線兼 RSI 偏弱 — 吸納區",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 23（超賣）",
-            "資金流：OUTFLOW（評分 -18.7）",
+            "RSI 37（偏弱）",
+            "資金流：OUTFLOW（評分 -10.5）",
             "均線空頭排列（價格低於所有均線）",
-            "遠低於長期平均 ＝ 均值回歸機會",
-            "資金流出 ＝ 恐慌拋售 — 逆勢買入區",
-            "輪動模式：將比重由落後者轉入呢隻"
-          ]
-        },
-        {
-          "ticker": "TLT",
-          "label": "20年期以上美債",
-          "action": "BUY",
-          "confidence": 70,
-          "rationale": "增持 — 投降式拋售訊號 — RSI 29 超賣，低於 SMA200 -4.7%",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -2.9）",
-            "均線空頭排列（價格低於所有均線）",
-            "遠低於長期平均 ＝ 均值回歸機會",
+            "價格已洗倉 — 精明資金常喺呢度吸納",
             "輪動模式：將比重由落後者轉入呢隻"
           ]
         },
@@ -3499,19 +3495,6 @@
           ]
         },
         {
-          "ticker": "USO",
-          "label": "石油",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "維持比重 — 跌勢未夠超賣 — 等投降式拋售",
-          "factors": [
-            "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "資金流：OUTFLOW（評分 -18.7）",
-            "均線空頭排列（價格低於所有均線）"
-          ]
-        },
-        {
           "ticker": "IBIT",
           "label": "比特幣ETF",
           "action": "HOLD",
@@ -3519,8 +3502,20 @@
           "rationale": "維持比重 — 跌勢未夠超賣 — 等投降式拋售",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 45（中性）",
-            "資金流：OUTFLOW（評分 -52.0）"
+            "RSI 56（中性）",
+            "資金流：OUTFLOW（評分 -46.1）"
+          ]
+        },
+        {
+          "ticker": "USO",
+          "label": "石油",
+          "action": "HOLD",
+          "confidence": 40,
+          "rationale": "維持比重 — 破位向下但未超賣 — 逆勢入場言之尚早",
+          "factors": [
+            "趨勢：早期跌勢",
+            "RSI 50（中性）",
+            "資金流：OUTFLOW（評分 -10.5）"
           ]
         },
         {
@@ -3531,8 +3526,8 @@
           "rationale": "維持比重 — 無極端情況 — 逆勢操作無優勢",
           "factors": [
             "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：OUTFLOW（評分 -3.2）"
+            "RSI 61（偏高）",
+            "資金流：OUTFLOW（評分 -7.6）"
           ]
         }
       ]
@@ -3815,18 +3810,6 @@
           ]
         },
         {
-          "ticker": "SPY",
-          "label": "標普500",
-          "action": "HOLD",
-          "confidence": 45,
-          "rationale": "維持比重 — 排名輕微轉差（變動：0）— 留意會否加速",
-          "factors": [
-            "趨勢：中性",
-            "RSI 52（中性）",
-            "資金流：OUTFLOW（評分 -3.2）"
-          ]
-        },
-        {
           "ticker": "4GLD.DE",
           "label": "Xetra 實金",
           "action": "HOLD",
@@ -3852,16 +3835,30 @@
           ]
         },
         {
+          "ticker": "TLT",
+          "label": "20年期以上美債",
+          "action": "SELL",
+          "confidence": 75,
+          "rationale": "減持 — 資金快速輪動出（排名變動：0），趨勢破壞 — 離場",
+          "factors": [
+            "趨勢：跌勢確立",
+            "RSI 15（超賣）",
+            "資金流：OUTFLOW（評分 -8.1）",
+            "均線空頭排列（價格低於所有均線）",
+            "排名變動：0（由領頭位置跌落）",
+            "輪動模式：將比重由呢隻轉去領先者"
+          ]
+        },
+        {
           "ticker": "USO",
           "label": "石油",
           "action": "SELL",
           "confidence": 75,
           "rationale": "減持 — 資金快速輪動出（排名變動：0），趨勢破壞 — 離場",
           "factors": [
-            "趨勢：跌勢確立",
-            "RSI 41（中性）",
-            "資金流：OUTFLOW（評分 -18.7）",
-            "均線空頭排列（價格低於所有均線）",
+            "趨勢：早期跌勢",
+            "RSI 50（中性）",
+            "資金流：OUTFLOW（評分 -10.5）",
             "排名變動：0（由領頭位置跌落）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
@@ -3874,8 +3871,8 @@
           "rationale": "減持 — 資金快速輪動出（排名變動：0），趨勢破壞 — 離場",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 23（超賣）",
-            "資金流：OUTFLOW（評分 -18.7）",
+            "RSI 37（偏弱）",
+            "資金流：OUTFLOW（評分 -10.5）",
             "均線空頭排列（價格低於所有均線）",
             "排名變動：0（由領頭位置跌落）",
             "輪動模式：將比重由呢隻轉去領先者"
@@ -3889,23 +3886,23 @@
           "rationale": "減持 — 資金快速輪動出（排名變動：0），趨勢破壞 — 離場",
           "factors": [
             "趨勢：跌勢確立",
-            "RSI 45（中性）",
-            "資金流：OUTFLOW（評分 -52.0）",
+            "RSI 56（中性）",
+            "資金流：OUTFLOW（評分 -46.1）",
             "排名變動：0（由領頭位置跌落）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
         },
         {
-          "ticker": "TLT",
-          "label": "20年期以上美債",
+          "ticker": "SPY",
+          "label": "標普500",
           "action": "SELL",
-          "confidence": 50,
-          "rationale": "減持 — 排名穩定但包尾 — 無催化劑輪動入",
+          "confidence": 60,
+          "rationale": "減持 — 由領頭位置跌落（排名變動：0）— 資金輪動去其他板塊",
           "factors": [
-            "趨勢：跌勢確立",
-            "RSI 29（超賣）",
-            "資金流：NEUTRAL（評分 -2.9）",
-            "均線空頭排列（價格低於所有均線）",
+            "趨勢：中性",
+            "RSI 61（偏高）",
+            "資金流：OUTFLOW（評分 -7.6）",
+            "排名變動：0（由領頭位置跌落）",
             "輪動模式：將比重由呢隻轉去領先者"
           ]
         }
