@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T22:29:20.960Z",
+  "timestamp": "2027-01-01T22:33:22.087Z",
   "stockCount": 19,
   "sectorPerformance": [
     {
@@ -1013,8 +1013,8 @@
       "avgPerf1W": -1.5,
       "avgPerf1M": -1.3,
       "avgPerf3M": -5.51,
-      "avgRelVolume": 0.83,
-      "flowScore": -7.56,
+      "avgRelVolume": 0.84,
+      "flowScore": -7.63,
       "signal": "OUTFLOW",
       "trendPhase": "NEUTRAL"
     },
@@ -1069,11 +1069,11 @@
       "totalAssets": 171456480,
       "sharesOutstanding": 4348927.837666456,
       "sharesPct5Day": -0.0027901077996194713,
-      "sharesPct1Month": -0.08047156625642295,
+      "sharesPct1Month": -0.07261854455187247,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -479720.5341472626,
-      "flow1Month": -15004833.98239389,
+      "flow1Month": -13425888.51485145,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1084,11 +1084,11 @@
       "totalAssets": 2884724992,
       "sharesOutstanding": 75496597.53991102,
       "sharesPct5Day": -0.014001570269563087,
-      "sharesPct1Month": 0.017656741897333943,
+      "sharesPct1Month": 0.03850589582211847,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -40964243.41658926,
-      "flow1Month": 50051105.182646275,
+      "flow1Month": 106960317.18672037,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1099,11 +1099,11 @@
       "totalAssets": 443285408,
       "sharesOutstanding": 6231169.637334833,
       "sharesPct5Day": -0.005903851560303572,
-      "sharesPct1Month": -0.10559005662603058,
+      "sharesPct1Month": -0.07688321478131062,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -2632633.9276018143,
-      "flow1Month": -52332302.07129121,
+      "flow1Month": -36919713.49498427,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1114,11 +1114,11 @@
       "totalAssets": 113289392,
       "sharesOutstanding": 828744.6378931969,
       "sharesPct5Day": -0.008485735186539754,
-      "sharesPct1Month": 0.07445453218196567,
+      "sharesPct1Month": 0.08097408757925162,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -969571.3052973151,
-      "flow1Month": 7850410.073109359,
+      "flow1Month": 8486332.147102118,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1129,11 +1129,11 @@
       "totalAssets": 773439936,
       "sharesOutstanding": 8688383.913727252,
       "sharesPct5Day": -0.0037070321276118363,
-      "sharesPct1Month": -0.026281277105454342,
+      "sharesPct1Month": -0.015648716338215036,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -2877834.9180289507,
-      "flow1Month": -20875627.43172419,
+      "flow1Month": -12295754.944400191,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1144,11 +1144,11 @@
       "totalAssets": 96904152,
       "sharesOutstanding": 986703.5128805621,
       "sharesPct5Day": -0.01028408512371444,
-      "sharesPct1Month": -0.015591728927693968,
+      "sharesPct1Month": -0.00245259871942967,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -1006925.8592592478,
-      "flow1Month": -1534833.9854014516,
+      "flow1Month": -238251.33401933312,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1159,11 +1159,11 @@
       "totalAssets": 347502848,
       "sharesOutstanding": 4934718.091451292,
       "sharesPct5Day": 0.0032661175802328525,
-      "sharesPct1Month": -0.005647907602074245,
+      "sharesPct1Month": -0.006207318061932255,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": 1131290.2341118455,
-      "flow1Month": -1973811.884106934,
+      "flow1Month": -2170533.8992400765,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1174,11 +1174,11 @@
       "totalAssets": 725556672,
       "sharesOutstanding": 5589804.869029275,
       "sharesPct5Day": -0.00493066255778134,
-      "sharesPct1Month": -0.023289006793492682,
+      "sharesPct1Month": -0.02160184898487607,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -3595201.8432952166,
-      "flow1Month": -17300403.47738695,
+      "flow1Month": -16019414.63426876,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1189,11 +1189,11 @@
       "totalAssets": 539189056,
       "sharesOutstanding": 4557040.703177823,
       "sharesPct5Day": -0.0045638945233265026,
-      "sharesPct1Month": -0.07778636140052841,
+      "sharesPct1Month": -0.06514175026799468,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -2472084.3117676973,
-      "flow1Month": -45479217.632175446,
+      "flow1Month": -37571170.64887285,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1204,11 +1204,11 @@
       "totalAssets": 565131712,
       "sharesOutstanding": 9348746.269644333,
       "sharesPct5Day": -0.010090984284532768,
-      "sharesPct1Month": -0.15771755017439854,
+      "sharesPct1Month": -0.1531733879842499,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -5760868.053475976,
-      "flow1Month": -105821021.3936652,
+      "flow1Month": -102220617.250476,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1219,11 +1219,11 @@
       "totalAssets": 13487866,
       "sharesOutstanding": 370088.2425572781,
       "sharesPct5Day": -0.003155439703663075,
-      "sharesPct1Month": -0.21016242007741467,
+      "sharesPct1Month": -0.20708601865532714,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -42694.8689788077,
-      "flow1Month": -3588892.9981246404,
+      "flow1Month": -3522637.4308090247,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1234,11 +1234,11 @@
       "totalAssets": 566300480,
       "sharesOutstanding": 9838437.804030577,
       "sharesPct5Day": -0.02067407922168181,
-      "sharesPct1Month": -0.23312911260453986,
+      "sharesPct1Month": -0.2261054353181141,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -11954897.48447764,
-      "flow1Month": -172155613.85869157,
+      "flow1Month": -165453567.44285977,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1249,11 +1249,11 @@
       "totalAssets": 197755696,
       "sharesOutstanding": 2064686.7404468574,
       "sharesPct5Day": -0.005220296512841922,
-      "sharesPct1Month": 0.06248718043269201,
+      "sharesPct1Month": 0.06574801065396883,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -1037760.7892527282,
-      "flow1Month": 11630442.310383648,
+      "flow1Month": 12199922.943804175,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1264,11 +1264,11 @@
       "totalAssets": 59840648,
       "sharesOutstanding": 4215317.554240631,
       "sharesPct5Day": -0.006903353057199222,
-      "sharesPct1Month": 0.002037736790938873,
+      "sharesPct1Month": 0.00698750913597614,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -415972.72691161186,
-      "flow1Month": 121691.51474647969,
+      "flow1Month": 415235.61197051406,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1279,11 +1279,11 @@
       "totalAssets": 14492515,
       "sharesOutstanding": 296704.16624014743,
       "sharesPct5Day": -0.00552768963046364,
-      "sharesPct1Month": 0.32001148454123846,
+      "sharesPct1Month": 0.3208069117690428,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -80555.41019042581,
-      "flow1Month": 3513432.492216531,
+      "flow1Month": 3520044.4058014657,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1294,11 +1294,11 @@
       "totalAssets": 229891088,
       "sharesOutstanding": 2430138.3509513745,
       "sharesPct5Day": -0.019344608879492534,
-      "sharesPct1Month": -0.152039077095027,
+      "sharesPct1Month": -0.13733231531027634,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -4534878.63576588,
-      "flow1Month": -41219386.303970814,
+      "flow1Month": -36597493.96500671,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1309,11 +1309,11 @@
       "totalAssets": 260131312,
       "sharesOutstanding": 8946906.689595873,
       "sharesPct5Day": -0.002579535683576879,
-      "sharesPct1Month": -0.08602497388684663,
+      "sharesPct1Month": -0.07574188339472666,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -672753.3931034207,
-      "flow1Month": -24484027.1151793,
+      "flow1Month": -21317460.07618326,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1324,11 +1324,11 @@
       "totalAssets": 63732208,
       "sharesOutstanding": 2297070.0306361504,
       "sharesPct5Day": -0.005406379527842922,
-      "sharesPct1Month": -0.03319890735968881,
+      "sharesPct1Month": -0.027209713431186888,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -346433.4553361237,
-      "flow1Month": -2188495.3226957023,
+      "flow1Month": -1782640.2462686598,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1339,11 +1339,11 @@
       "totalAssets": 890204032,
       "sharesOutstanding": 14605480.426579162,
       "sharesPct5Day": -0.0021328958162428486,
-      "sharesPct1Month": -0.006149506450067146,
+      "sharesPct1Month": 0.000773339325595037,
       "sharesPct3Month": 0,
       "sharesPct1Year": 0,
       "flow5Day": -1902770.8674778938,
-      "flow1Month": -5508188.074753642,
+      "flow1Month": 687897.8073223829,
       "flow3Month": 0,
       "flow6Month": 0,
       "flow1Year": 0
@@ -1355,133 +1355,133 @@
       "sector": "Consumer Cyclical",
       "totalAssets": 171456480,
       "price": 39.425,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXV1.DE",
       "sector": "Financial",
       "totalAssets": 2884724992,
       "price": 38.21,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXV6.DE",
       "sector": "Basic Materials",
       "totalAssets": 443285408,
       "price": 71.14,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXV7.DE",
       "sector": "Basic Materials",
       "totalAssets": 113289392,
       "price": 136.7,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXV8.DE",
       "sector": "Industrials",
       "totalAssets": 773439936,
       "price": 89.02,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXH2.DE",
       "sector": "Financial",
       "totalAssets": 96904152,
       "price": 98.21,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXH3.DE",
       "sector": "Consumer Defensive",
       "totalAssets": 347502848,
       "price": 70.42,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXV4.DE",
       "sector": "Healthcare",
       "totalAssets": 725556672,
       "price": 129.8,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXH4.DE",
       "sector": "Industrials",
       "totalAssets": 539189056,
       "price": 118.32,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXH5.DE",
       "sector": "Financial",
       "totalAssets": 565131712,
       "price": 60.45,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXH6.DE",
       "sector": "Communication Services",
       "totalAssets": 13487866,
       "price": 36.445,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXH1.DE",
       "sector": "Energy",
       "totalAssets": 566300480,
       "price": 57.56,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXH7.DE",
       "sector": "Consumer Defensive",
       "totalAssets": 197755696,
       "price": 95.78,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXI5.DE",
       "sector": "Real Estate",
       "totalAssets": 59840648,
       "price": 14.196,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXH8.DE",
       "sector": "Consumer Cyclical",
       "totalAssets": 14492515,
       "price": 48.845,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXV3.DE",
       "sector": "Technology",
       "totalAssets": 229891088,
       "price": 94.6,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXV2.DE",
       "sector": "Communication Services",
       "totalAssets": 260131312,
       "price": 29.075,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXV9.DE",
       "sector": "Consumer Cyclical",
       "totalAssets": 63732208,
       "price": 27.745,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     {
       "ticker": "EXH9.DE",
       "sector": "Utilities",
       "totalAssets": 890204032,
       "price": 60.95,
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     }
   ],
   "nportData": [],
